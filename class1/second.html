@@ -1,0 +1,63 @@
+<html>
+  <head>
+    <title>Second Html</title>
+  </head>
+  <body>
+    <h1>This is second page</h1>
+    <h2>If u want to go back then click this below href link </h2>
+    <a href="first.html">
+      Go to first.html file
+    </a>
+    <img src="./img/image_not_available.png" width="60px">
+    <div>
+      <br>
+      <br>
+      <h2>Here we are using img tag with src path to the image </h2>
+      <h3>img tag dont need to be closed just use - img</h3>
+      <img src="./img/image_not_available.png" width="270px"/>
+    </div>
+    <h1>Sign up form</h1>
+    <form>
+      <span>Name</span>
+      <input type="text" name="user_name" id="user_name">
+      <span>we can use this if we want in same line-span tag</span>
+      <input type="text" name="password" id="password">
+      <br>
+      <div>
+        <span>Email</span>
+        <input type="email" name="user_email" id ="user_email">
+      </div>
+      <div>
+        <span>Address</span>
+        <textarea rows="5"></textarea>
+      </div>
+      <div>
+        <h5>in type = radio button always remember name should be same for all the radio buttons see code once name ='user_gender' for all three becuase radio means choose one</h5>
+        <span>Gender</span>
+        <input type="radio" name="user_gender"> Male
+        <input type="radio" name="user_gender"> Female
+        <input type="radio" name="user_gender"> Others
+      </div>
+      <div>
+        <span>Hobby</span>
+        <input type="checkbox" name="gardening_check"> Gardening
+        <input type="checkbox" name="cricket_check"> Cricket
+        <input type="checkbox" name="cooking_check"> Cooking
+      </div>
+      <div>
+        <h4>for dropdown - option tag</h4>
+        <span>Country</span>
+        <select>
+          <option value="">Select Country</option>
+          <option value="ind">India</option>
+          <option value="us">USA</option>
+          <option value="uk">Uk</option>
+        </select>
+      </div>
+      <div>
+            <!-- <input type="submit"></input> -->
+            <button>Submit</button>
+      </div>
+    </form>
+  </body>
+</html>
