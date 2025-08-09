@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Data Types</title>
+  <meta name="description" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body onload="checkDataTypes()">
+  <div>Primitive
+    <ul>
+      <li>Number</li>
+      <li>String</li>
+      <li>Boolean</li>
+      <li>undefined</li>
+      <li>null</li>
+      <li>symbol</li>
+    </ul>
+  </div>
+  <div>Non Primitive</div>
+  <ul>
+    <li>Object</li>
+    <li>Array</li>
+  </ul>
+  <div>
+    <hr />
+    <form onsubmit="return handleSubmit()">
+      <div id="error_container">
+      </div>
+      <div>
+        User Name:
+        <input type="text" name="user_name" id="user_name"  onkeyup="checkLength()"/>
+      </div>
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+  <script src="data_type.js"></script>
+</body>
+
+</html>
